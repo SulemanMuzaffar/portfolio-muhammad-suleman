@@ -1,68 +1,71 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Muhammad Suleman - Research Portfolio</title>
+<title>Muhammad Suleman — Research Portfolio</title>
+<meta name="description" content="Research portfolio of Muhammad Suleman: machine learning, data analytics and decision systems. PhD applicant — TU Delft.">
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:920px;margin:40px auto;padding:0 20px;line-height:1.55;color:#17202a}
-h1{margin-bottom:4px} h2{margin-top:36px;border-bottom:2px solid #0b5cad;padding-bottom:6px;color:#0b3d6b}
-table{border-collapse:collapse;width:100%;margin:12px 0} th,td{border:1px solid #ccd6e0;padding:9px;text-align:left;vertical-align:top}
-th{background:#eef4fa} a{color:#0b5cad} .muted{color:#52616f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#05070f;color:#e6edf7;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.65;overflow-x:hidden}
+#bg{position:fixed;inset:0;z-index:-2}.grid-overlay{position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(103,232,249,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(103,232,249,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0%,black 30%,transparent 75%)}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);z-index:-1;opacity:.5;animation:drift 14s ease-in-out infinite alternate}.orb-a{width:420px;height:420px;background:#155e75;top:-160px;right:-80px}.orb-b{width:380px;height:380px;background:#4c1d95;bottom:-180px;left:-100px;animation-delay:-6s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-50px,40px) scale(1.12)}}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px 70px}
+.topbar{position:sticky;top:14px;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;padding:12px 16px;border-radius:18px;background:rgba(10,15,30,.62);border:1px solid rgba(103,232,249,.22);backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.brand{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:700;letter-spacing:.1em;font-size:.95rem}.brand span{background:linear-gradient(90deg,#22d3ee,#a78bfa,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.status{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.72rem;letter-spacing:.14em;color:#67e8f9}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 12px #34d399;margin-right:7px;animation:pulse 1.8s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.tabs{display:flex;gap:6px;background:rgba(255,255,255,.05);padding:5px;border-radius:999px;border:1px solid rgba(148,163,184,.25)}.tabs a{padding:9px 22px;border-radius:999px;color:#a5b4fc;text-decoration:none;font-weight:600;transition:all .25s ease}.tabs a:hover{color:#fff;transform:translateY(-1px)}.tabs a.active{background:linear-gradient(135deg,#06b6d4,#8b5cf6,#ec4899);color:#fff;box-shadow:0 8px 28px rgba(139,92,246,.5)}
+.hero{padding:78px 0 30px}.eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;color:#22d3ee;letter-spacing:.18em;font-size:.82rem}
+h1{font-size:clamp(2.6rem,7vw,4.8rem);line-height:1.04;margin:16px 0;background:linear-gradient(90deg,#fff,#67e8f9 45%,#a78bfa 75%,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:1.18rem;color:#cbd5e1;max-width:800px}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.chip{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;padding:7px 13px;border-radius:999px;border:1px solid rgba(103,232,249,.35);background:rgba(8,145,178,.1);color:#a5f3fc}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px;margin-top:24px}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(103,232,249,.18);border-radius:22px;padding:28px;backdrop-filter:blur(14px);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}.card:hover{transform:translateY(-5px);border-color:rgba(167,139,250,.65);box-shadow:0 24px 60px rgba(76,29,149,.35)}
+.card h2{font-size:1.45rem;line-height:1.3;margin:8px 0 12px;color:#f8fafc}.num{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:#c4b5fd}
+.wide{grid-column:1/-1}ul{padding-left:20px;margin:10px 0}li{margin:7px 0}li::marker{color:#22d3ee}
+a{color:#67e8f9}a:hover{color:#f0abfc}.btn{display:inline-block;margin-top:14px;padding:11px 22px;border-radius:999px;background:linear-gradient(135deg,#06b6d4,#8b5cf6);color:#fff;text-decoration:none;font-weight:700;transition:all .25s ease}.btn:hover{color:#fff;transform:translateY(-2px);box-shadow:0 14px 34px rgba(99,102,241,.5)}
+.terminal{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86rem;color:#a5f3fc;background:rgba(2,6,23,.65);border:1px solid rgba(103,232,249,.25);border-radius:14px;padding:16px 18px;margin-top:22px;overflow-x:auto;white-space:nowrap}
+footer{margin-top:54px;padding-top:22px;border-top:1px solid rgba(148,163,184,.2);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;color:#94a3b8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:680px){.topbar{flex-direction:column;align-items:stretch;text-align:center}.tabs{justify-content:center}.tabs a{flex:1;text-align:center}.status{display:none}.hero{padding-top:48px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<canvas id="bg" aria-hidden="true"></canvas><div class="grid-overlay" aria-hidden="true"></div><div class="orb orb-a" aria-hidden="true"></div><div class="orb orb-b" aria-hidden="true"></div>
+<div class="wrap">
+<header class="topbar">
+<div class="brand">MS://<span>SULEMAN.AI</span></div>
+<div class="status"><span class="dot"></span>SYSTEM ONLINE</div>
+<nav class="tabs" aria-label="Portfolio"><a href="index.html" class="active" aria-current="page">Research</a><a href="projects.html">Projects</a></nav>
+</header>
+<section class="hero">
+<div class="eyebrow">&gt; MODULE_01 // AI_RESEARCH_PROFILE</div>
 <h1>Muhammad Suleman</h1>
-<p class="muted">Research portfolio - predictive modelling, time-series forecasting and data-intensive systems</p>
-
-<h2>1. Profile</h2>
-<ul>
-<li><strong>Master's degree:</strong> MSc Computer Science, Sir Syed CASE Institute of Technology, Islamabad, Pakistan, completed 2025.</li>
-<li><strong>Bachelor's degree:</strong> BSc Electrical Engineering, specialisation in Computer Engineering, UET Taxila / CASE Islamabad, 2021.</li>
-<li><strong>Thesis title:</strong> GRU-Attention Based Deep Learning Model for Remaining Useful Life Prediction Using C-MAPSS Dataset.</li>
-<li><strong>Earliest possible starting date:</strong> April 2027.</li>
-<li><strong>Contact:</strong> <a href="mailto:suleman.muhammad.official@gmail.com">suleman.muhammad.official@gmail.com</a> | <a href="https://www.linkedin.com/in/muhammad-suleman-ms">LinkedIn</a> | <a href="https://github.com/SulemanMuzaffar">GitHub</a></li>
-</ul>
-
-<h2>2. Motivation</h2>
-<p>I want to do this PhD because it sits where my two backgrounds meet. My MSc research was predictive modelling on multivariate sensor time series: a GRU-attention network forecasting remaining useful life from long, noisy operational records. A cognitive digital twin for buildings needs the same capability, agents that forecast energy use, comfort and occupancy-driven demand from incomplete building data and explain the reasoning behind their proposals. My BSc is in electrical engineering, and four years implementing data-intensive enterprise systems taught me the operational side: data pipelines, data quality, and coordinating competing objectives among the people who use a system. I have not worked on multi-agent systems or building science yet. That is precisely the research direction I want to build during this PhD, starting from a tested base in forecasting and attention-based explainability.</p>
-
-<h2>3. Technical skills</h2>
-<table>
-<tr><th>Language, framework, or tool</th><th>Past project</th><th>Evidence</th></tr>
-<tr><td>Python, TensorFlow, NumPy, Pandas, Matplotlib</td><td>MSc thesis: GRU-attention forecasting model on NASA C-MAPSS FD001</td><td>Thesis submitted with application; code on request</td></tr>
-<tr><td>Deep learning, GRU networks, Bahdanau attention</td><td>MSc thesis architecture, three GRU blocks plus attention, RMSE 7.6-8.4</td><td>Thesis submitted with application</td></tr>
-<tr><td>Time-series modelling and feature selection</td><td>Thesis data preparation: RUL labelling, correlation selection, normalisation, filtering</td><td>Thesis submitted with application</td></tr>
-<tr><td>SQL, MySQL, Microsoft SQL Server</td><td>Enterprise database solutions and stored procedures at Care Pvt Ltd</td><td>Employer work, described in CV</td></tr>
-<tr><td>ETL and data migration</td><td>Supply-chain system implementations, data pipelines and migration</td><td>Employer work, described in CV</td></tr>
-<tr><td>Linux and shell scripting</td><td>Implementation and support work at Care Pvt Ltd</td><td>Employer work, described in CV</td></tr>
-<tr><td>Power BI</td><td>Analytics and reporting dashboards for enterprise clients</td><td><a href="https://github.com/SulemanMuzaffar/data-analysis/tree/main/Covid%20Cases%20Analysis">COVID-19 dashboard project</a></td></tr>
-</table>
-
-<h2>4. Experience and fit</h2>
-<table>
-<tr><th>Requirement or research activity</th><th>Experience and contribution</th><th>Evidence</th></tr>
-<tr><td>Master's in computer science or related field</td><td>MSc Computer Science 2025, BSc Electrical Engineering 2021</td><td>CV</td></tr>
-<tr><td>Machine learning and predictive modelling</td><td>GRU-attention forecasting thesis, RMSE 7.6-8.4 on C-MAPSS FD001</td><td>Thesis submitted with application</td></tr>
-<tr><td>Programming and software prototypes</td><td>Python research code; four years enterprise application development</td><td><a href="https://github.com/SulemanMuzaffar">GitHub profile</a></td></tr>
-<tr><td>Learning from incomplete operational data</td><td>Thesis forecasting from noisy multivariate sensor records</td><td>Thesis submitted with application</td></tr>
-<tr><td>Explainable, traceable proposals</td><td>Attention weights show which record segments drive predictions</td><td>Thesis submitted with application</td></tr>
-<tr><td>Data pipelines and databases</td><td>ETL, migration, SQL optimisation in live implementations</td><td>CV</td></tr>
-<tr><td>Coordinating competing user objectives</td><td>Stakeholder and end-user coordination in system implementations</td><td>CV</td></tr>
-<tr><td>Multi-agent systems and reinforcement learning</td><td>No prior experience. A research direction I want to develop in this PhD</td><td>Stated plainly</td></tr>
-<tr><td>Building science and smart building automation</td><td>No prior experience. Electrical engineering background, energy-management interest</td><td>Stated plainly</td></tr>
-<tr><td>Knowledge graphs and agentic AI</td><td>No prior experience</td><td>Stated plainly</td></tr>
-</table>
-
-<h2>5. Selected work and code</h2>
-<table>
-<tr><th>Project or publication</th><th>Individual contribution</th><th>Link to work or code</th></tr>
-<tr><td>MSc thesis, GRU-attention RUL prediction, 2025</td><td>Designed architecture, data preparation and evaluation</td><td>Thesis submitted with application; code on request</td></tr>
-<tr><td>Greenfield SCM implementation, Heavy Industries Taxila</td><td>Led implementation, system architecture, stakeholder coordination</td><td>Employer project, no public link</td></tr>
-<tr><td>SCM implementation, PAC Kamra, ongoing</td><td>Leading implementation work</td><td>Employer project, no public link</td></tr>
-<tr><td>Sales data analysis project, 2023</td><td>Individual analysis and visualisation project</td><td><a href="https://github.com/SulemanMuzaffar/data-analysis/tree/main/Sales%20Performance">GitHub project</a></td></tr>
-<tr><td>Data professionals survey analysis, 2023</td><td>Individual statistical analysis project</td><td><a href="https://github.com/SulemanMuzaffar/data-analysis/tree/main/Data%20Professionals%20Survey">GitHub project</a></td></tr>
-<tr><td>COVID-19 data dashboard, 2023</td><td>Built updating data dashboard</td><td><a href="https://github.com/SulemanMuzaffar/data-analysis/tree/main/Covid%20Cases%20Analysis">GitHub project</a></td></tr>
-</table>
+<p class="lede"><strong>Research Portfolio</strong> — Machine Learning, Data Analytics &amp; Decision Systems<br>PhD applicant — TU Delft</p>
+<div class="chips"><span class="chip">Machine Learning</span><span class="chip">Data Analytics</span><span class="chip">Decision Systems</span><span class="chip">TU Delft PhD Applicant</span></div>
+<div class="terminal">$ whoami &rarr; researcher.init() // status: open_to_phd_collaboration</div>
+</section>
+<main class="grid">
+<section class="card wide"><div class="num">01 // Overview</div><h2>Research Interests</h2>
+<p>I am interested in machine learning and data analytics for decision support: predictive modelling, data visualisation, and building analytical tools that turn raw data into actionable decisions. My background in data analysis (SQL, Python, Power BI, Tableau) informs a practical, problem-driven approach to research.</p></section>
+<section class="card"><div class="num">02 // Background</div><h2>Education</h2>
+<ul><li><strong>BS Computer Science</strong> — foundation in programming, algorithms, and data systems.</li><li>Continuous specialisation in data analysis and machine learning through applied projects.</li></ul></section>
+<section class="card"><div class="num">03 // Work</div><h2>Selected Projects</h2>
+<ul><li><strong>Sales Performance Analysis (Power BI)</strong> — dashboard evaluating sales, profit, and geographical performance for data-driven decisions.</li><li><strong>Data Professionals Survey Breakdown (Power BI)</strong> — interactive analysis of salary trends, job satisfaction, tools, and demographics in the data industry.</li><li><strong>COVID-19 Dashboard (Tableau)</strong> — visualisation of cases, deaths, recoveries, and vaccination rates across regions and time.</li></ul>
+<p>Full details and code: <a href="projects.html">Projects tab</a> · <a href="https://github.com/SulemanMuzaffar/data-analysis">github.com/SulemanMuzaffar/data-analysis</a></p></section>
+<section class="card"><div class="num">04 // Stack</div><h2>Technical Skills</h2>
+<ul><li><strong>Languages &amp; Querying:</strong> Python, SQL</li><li><strong>Analysis &amp; Visualisation:</strong> Excel, Power BI, Tableau</li><li><strong>Methods:</strong> data cleaning, exploratory analysis, dashboard design, KPI reporting</li></ul></section>
+<section class="card"><div class="num">05 // Contact</div><h2>Contact</h2>
+<p>Email: <a href="mailto:sulemanmuzaffar16@gmail.com">sulemanmuzaffar16@gmail.com</a><br>GitHub: <a href="https://github.com/SulemanMuzaffar">github.com/SulemanMuzaffar</a><br>LinkedIn: <a href="https://www.linkedin.com/in/muhammad-suleman-0a415a1a2/">linkedin.com/in/muhammad-suleman-0a415a1a2</a></p>
+<a class="btn" href="mailto:sulemanmuzaffar16@gmail.com">Initialise Contact</a></section>
+</main>
+<footer><span>&copy; Muhammad Suleman</span><span>DESIGNED BY AN AI SYSTEM // HUMAN-APPROVED</span></footer>
+</div>
+<script>
+var c=document.getElementById('bg'),x=c.getContext('2d'),w,h,pts=[];
+function size(){w=c.width=window.innerWidth;h=c.height=window.innerHeight;}size();window.addEventListener('resize',size);
+for(var i=0;i<70;i++){pts.push({x:Math.random()*window.innerWidth,y:Math.random()*window.innerHeight,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35});}
+function tick(){x.clearRect(0,0,w,h);for(var i=0;i<pts.length;i++){var p=pts[i];p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;x.beginPath();x.arc(p.x,p.y,1.6,0,6.283);x.fillStyle='rgba(103,232,249,.8)';x.fill();for(var j=i+1;j<pts.length;j++){var q=pts[j],dx=p.x-q.x,dy=p.y-q.y,d=dx*dx+dy*dy;if(d<14400){x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.strokeStyle='rgba(139,92,246,'+(0.16*(1-d/14400))+')';x.stroke();}}}requestAnimationFrame(tick);}
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){tick();}
+</script>
 </body>
 </html>
